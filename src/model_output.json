@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-28 06:18:44 UTC",
+  "last_updated": "2026-12-03 23:46:43 UTC",
   "live_weather": {
-    "temperature": 28.0,
-    "humidity": 50.0,
-    "precipitation": 0.0
+    "temperature": 13.1,
+    "humidity": 89,
+    "precipitation": 0.3
   },
   "reservoir_status": {
     "total_capacity_mcm": 78.48,
@@ -17,13 +17,13 @@
       "lat": 34.7754,
       "lng": 32.4245,
       "basePop": 40830,
-      "currentYearVal": 5.38,
+      "currentYearVal": 5.16,
       "lastYearVal": 3.9,
       "status": "Optimal",
       "diffText": "+7.7% vs last year",
       "isHigher": true,
       "isAnomaly": true,
-      "anomalyScore": -0.048
+      "anomalyScore": -0.047
     },
     {
       "id": 2,
@@ -37,7 +37,7 @@
       "diffText": "+12.0% vs last year",
       "isHigher": true,
       "isAnomaly": false,
-      "anomalyScore": 0.108
+      "anomalyScore": 0.109
     },
     {
       "id": 3,
@@ -65,7 +65,7 @@
       "diffText": "+10.0% vs last year",
       "isHigher": true,
       "isAnomaly": false,
-      "anomalyScore": 0.058
+      "anomalyScore": 0.056
     }
   ],
   "dams": [
