@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-03 23:46:43 UTC",
+  "last_updated": "2026-12-05 06:00:28 UTC",
   "live_weather": {
-    "temperature": 13.1,
-    "humidity": 89,
-    "precipitation": 0.3
+    "temperature": 12.6,
+    "humidity": 53,
+    "precipitation": 0.0
   },
   "reservoir_status": {
     "total_capacity_mcm": 78.48,
